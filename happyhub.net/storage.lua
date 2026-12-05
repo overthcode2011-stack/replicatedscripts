@@ -101,6 +101,25 @@ local WebStorage = {
             MobileFriendly = true,
         },
     },
+       {
+            Id = "6",
+            GameName = "Universal",
+            Title = "Hexadecompiler",
+            Name = "Hexadecompiler",
+            Description = "New decompiler fast and eficent.",
+            Thumbnail = "https://cdn.rblxscripts.net/thumbnails/FfCAJLZMaS8rNX8HHQQ7zdWfCYFGaKO2_1796442007282_thumb.jpg",
+            Uploader = "replicated man",
+            Verified = true,
+            CreatorComment = "Im working.",
+            ScriptCode = [==[loadstring(game:HttpGet('https://raw.githubusercontent.com/overthcode2011-stack/HHB/refs/heads/main/Tools/Hexadecompiler.lua'))()]==],
+            IsOfficial = true,
+            GameUrl = "https://www.roblox.com",
+            
+         
+            OpenSource = true,
+            MobileFriendly = true,
+        },
+    },
 
     PrivacyPolicy = {
         WhatWeHide = {
