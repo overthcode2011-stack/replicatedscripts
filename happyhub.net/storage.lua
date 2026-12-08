@@ -1,5 +1,5 @@
 -- replicatedscripts.net | storage.lua
--- Database consumed by source.js. Keep the table structure intact.
+-- Database consumed by source.js
 
 local WebStorage = {
     SiteConfig = {
@@ -23,8 +23,6 @@ local WebStorage = {
             ScriptCode = [==[loadstring(game:HttpGet('https://raw.githubusercontent.com/overthcode2011-stack/HHB/refs/heads/main/MurderMistery.lua'))()]==],
             IsOfficial = true,
             GameUrl = "https://www.roblox.com/games/142823291",
-            
-         
             OpenSource = true,
             MobileFriendly = true,
         },
@@ -41,8 +39,6 @@ local WebStorage = {
             ScriptCode = [==[loadstring(game:HttpGet('https://raw.githubusercontent.com/overthcode2011-stack/HHB/refs/heads/main/Rivals.lua'))()]==],
             IsOfficial = true,
             GameUrl = "https://www.roblox.com/games/17625359962",
-            
-         
             OpenSource = true,
             MobileFriendly = true,
         },
@@ -59,8 +55,6 @@ local WebStorage = {
             ScriptCode = [==[loadstring(game:HttpGet('https://raw.githubusercontent.com/overthcode2011-stack/HHB/refs/heads/main/FPSFlick.lua'))()]==],
             IsOfficial = true,
             GameUrl = "https://www.roblox.com/games/136801880565837",
-            
-         
             OpenSource = true,
             MobileFriendly = true,
         },
@@ -77,8 +71,6 @@ local WebStorage = {
             ScriptCode = [==[loadstring(game:HttpGet('https://raw.githubusercontent.com/overthcode2011-stack/HHB/refs/heads/main/prisonlife.lua'))()]==],
             IsOfficial = true,
             GameUrl = "https://www.roblox.com/games/155615604",
-            
-         
             OpenSource = true,
             MobileFriendly = true,
         },
@@ -95,13 +87,10 @@ local WebStorage = {
             ScriptCode = [==[loadstring(game:HttpGet('https://raw.githubusercontent.com/overthcode2011-stack/HHB/refs/heads/main/Mouse.lua'))()]==],
             IsOfficial = true,
             GameUrl = "https://www.roblox.com/games/81688312343760",
-            
-         
             OpenSource = true,
             MobileFriendly = true,
         },
-    },
-       {
+        {
             Id = "6",
             GameName = "Universal",
             Title = "Hexadecompiler",
@@ -114,8 +103,6 @@ local WebStorage = {
             ScriptCode = [==[loadstring(game:HttpGet('https://raw.githubusercontent.com/overthcode2011-stack/HHB/refs/heads/main/Tools/Hexadecompiler.lua'))()]==],
             IsOfficial = true,
             GameUrl = "https://www.roblox.com",
-            
-         
             OpenSource = true,
             MobileFriendly = true,
         },
