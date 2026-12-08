@@ -16,7 +16,7 @@ local WebStorage = {
             Title = "Happy Hub by replicated man fully free",
             Name = "Happy Hub",
             Description = "Keyless · Auto Farm · Esp · fully free · xeno supported",
-            Thumbnail = "https://www.rblxscripts.net/_next/image?url=https%3A%2F%2Fcdn.rblxscripts.net%2Fthumbnails%2FFfCAJLZMaS8rNX8HHQQ7zdWfCYFGaKO2_1792456751969_thumb.jpg&w=1080&q=75",
+            Thumbnail = "https://cdn.rblxscripts.net/thumbnails/FfCAJLZMaS8rNX8HHQQ7zdWfCYFGaKO2_1795475402030_thumb.jpg",
             Uploader = "replicated man",
             Verified = true,
             CreatorComment = "My principal script.",
